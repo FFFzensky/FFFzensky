@@ -21,7 +21,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=FFFzensky&custom_title=GitHub Stats&show_icons=true&hide_rank=true&hide=contribs&include_all_commits=true&card_width=458&line_height=24&bg_color=0d0d0d&title_color=d1245b&icon_color=d1245b&text_color=f2d7e0&border_color=5c001d&border_radius=10
+          options: username=FFFzensky&custom_title=GitHub Stats&show_icons=true&hide_rank=true&hide=contribs&card_width=458&line_height=24&bg_color=0d0d0d&title_color=d1245b&icon_color=d1245b&text_color=f2d7e0&border_color=5c001d&border_radius=10
           path: assets/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
